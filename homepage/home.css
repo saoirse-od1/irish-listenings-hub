@@ -1,0 +1,192 @@
+/* Reset some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e4f5ec; /* Light green background */
+    color: #333;
+    line-height: 1.6;
+}
+
+.page.title {
+    text-align: center;
+    margin: 1rem 0;
+    color: #2a6041; /* Dark green color */
+}
+
+/* Banner style */
+.banner {
+    background-color: #4ca973; /* Medium green color */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+nav {
+    background-color: #2a6041; /* Dark green color */
+    color: #fff;
+    text-align: center;
+    padding: 0.5rem 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+#choose_listenings {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 10px;
+}
+
+#choose_listenings input[type="text"] {
+    padding: 0.5rem;
+    margin-right: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#choose_listenings button {
+    padding: 0.5rem 1rem;
+    background-color: #4ca973; /* Medium green color */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#choose_listenings button:hover {
+    background-color: #3d8b5f; /* Darker green for hover effect */
+}
+
+#choose_listenings a {
+    text-decoration: none;
+    color: white;
+}
+#choose_listenings input[type="text"] {
+    padding: 0.5rem;
+    margin-right: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#choose_listenings button {
+    padding: 0.5rem 1rem;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#choose_listenings button:hover {
+    background-color: #555;
+}
+
+#choose_listenings a {
+    text-decoration: none;
+    color: white;
+}
+/* Responsive design for smaller screens */
+@media screen and (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    #choose_listenings {
+        flex-direction: column;
+    }
+}
+#suggestions {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    position: absolute;
+    width: auto;
+}
+
+#suggestions div {
+    padding: 5px;
+    cursor: pointer;
+}
+
+#suggestions div:hover {
+    background-color: #f4f4f4;
+}
+/* Style for the buttons */
+#choose_listenings button {
+    padding: 10px 15px;
+    background-color: #4ca973; /* Medium green color */
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    margin: 5px;
+}
+
+#choose_listenings button:hover {
+    background-color: #3d8b5f; /* Darker green for hover effect */
+    transform: scale(1.05);
+}
+
+#choose_listenings button:active {
+    transform: scale(0.95);
+}
+
+/* Style for the search input field to match the buttons */
+#search_listenings {
+    padding: 10px;
+    border: 1px solid #4ca973;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+/* Optional: Style for the suggestions box to complement the buttons */
+#suggestions {
+    background-color: white;
+    border: 1px solid #4ca973;
+    border-radius: 5px;
+    padding: 10px;
+    position: absolute;
+    width: auto;
+    z-index: 10; /* To ensure it's on top of other elements */
+}
+
+#suggestions div {
+    padding: 5px;
+    cursor: pointer;
+}
+
+#suggestions div:hover {
+    background-color: #f4f4f4;
+}

@@ -1,0 +1,272 @@
+
+/* General styles */
+body {
+    background: linear-gradient(to bottom, #c0e6c7, #c0e6c7 50%, #fff 50%);
+    font-family: 'Roboto', Arial, sans-serif;
+    color: #333;
+    padding: 20px;
+  }
+  
+  
+  h1 {
+    text-align: center;
+    font-weight: 500;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #333;
+    background-color: #a1d8b2;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  
+  
+  
+  
+  
+  /* Quiz container styles */
+  #quizContainer {
+    max-width: 800px; /* set max-width to allow space for buttons */
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+  
+  
+  .question {
+    margin-bottom: 20px;
+  }
+  
+  
+  h3 {
+    font-weight: 500;
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  h2 {
+  text-align:center,
+  }
+  input[type="text"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    font-size: 16px;
+  }
+  
+  
+  /* Buttons styles */
+  button {
+    padding: 16px 32px;
+    border-radius: 12px;
+    border: none;
+    background-color: #50C878;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 24px;
+    width: 45%; /* reduce button width to fit within container */
+    box-sizing: border-box;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    margin: 10px; /* add margin to create space between buttons */
+  }
+  
+  
+  button:first-child {
+    margin-right: 10px;
+  }
+  
+  
+  button:hover {
+    background-color: #44A047; /* Change button hover color to a darker green */
+  }
+  
+  
+  /* Results container styles */
+  #results {
+    background-color: #f7f7f7;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    position: relative;
+    width: 100%;
+  }
+   .resultDiv {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 20px;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        background-color: #fff;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        width: 100%;
+      }
+  
+  
+      .resultRow {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        margin-bottom: 10px;
+      }
+  
+  
+      .answerSection {
+        width: 50%;
+      }
+  
+  
+      .your-answer,
+      .other-answers {
+        display: flex;
+        flex-direction: column;
+      }
+  
+  
+  .questionText {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+    background-color: #eef2f7;
+    padding: 10px;
+    border-radius: 5px;
+    width: 100%;
+    text-align: center;
+  }
+  .questionTitle {
+    font-size:30px,
+  }
+  .result {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    display: inline-block;
+    padding:5px 10px;
+    border-radius: 5px;
+    color: #fff;
+  }
+  
+  
+  .correct {
+    background-color: #4caf50;
+  }
+  
+  
+  .partial {
+    background-color: #ff9800;
+  }
+  
+  
+  .incorrect {
+    background-color: #f44336;
+  }
+  
+  
+  .correct {
+  background-color: #4caf50;
+  color: #fff;
+  }
+  
+  
+  .incorrect {
+    background-color: #f44336;
+    color: #fff; /* add this line */
+  }
+  
+  
+  
+  
+  .your-answer-label,
+  .other-answers-label {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 5px;
+  color: #333;
+  }
+  
+  
+  .your-answer,
+  .other-answers {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+  }
+  .question h2 {
+      text-align: center;
+      background-color:#c0e6c7;
+    }
+  .answersList {
+  list-style-type: none;
+  padding: 0;
+  }
+  
+  
+  .answersList li {
+  font-size: 16px;
+  color: #333;
+  background-color: #eef2f7;
+  padding: 5px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  }
+  
+  
+  .final-score {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 20px;
+  background-color: #eef2f7;
+  padding: 10px;
+  border-radius: 5px;
+  width: 100%;
+  }
+  
+  
+  /* Responsive styles */
+  
+  
+  h1 {
+  font-size: 28px;
+  }
+  
+  
+  h3 {
+  font-size: 20px;
+  }
+  
+  
+  button {
+  padding: 8px 16px;
+  }
+  .correct-answer {
+    background-color: #4caf50;
+    color: #fff;
+  }
+  
+  
+  .your-answer-correct {
+    background-color: #50c878;
+  }
+  
+  
+  .user-answer-highlight {
+    background-color: #eef2f7;
+    font-weight: bold;
+  }
+  .answersList.hidden {
+    display: none;
+  }
+  
+  
+  

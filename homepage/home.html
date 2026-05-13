@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="home.css" >
+</head>
+<body>
+
+<header>
+  <h1 class="page title"> Irish Listenings Hub</h1>
+</header>
+
+
+
+<nav>
+    <ul>
+        <li><a href="#">Settings</a></li>
+        <li><a href="#">Notes</a></li>
+        <li><a href="#"> practise</a></li>
+        <li><a href="#">Leaving Cert</a></li>
+        <li><a href="#">Junior Cert</a></li>
+        <li><input id="search_listenings" type="text" placeholder="Search4" ></li>
+        <li> <button id ="choose_listenings" >Search</button></li>
+    </ul>
+</nav>
+<div id="leaving_cert"> 
+<h1> Leaving cert listenings</h1>
+<div id="choose_listenings">
+    
+    
+    <!-- Year Buttons -->
+    <button <a href="2023lc.html">2023</button>
+    <button <a href="2019lc.html">2023</button>
+    <button <a href="2017lc.html">2023</button>
+    <button a href="2016lc.html">2023</button>
+    <button a href="2015lc.html">2023</button>
+    <button a href="2014lc.html">2023</button>
+    <button a href="2013lc.html">2023</button>
+    <button a href="2012lc.html">2023</button>
+    <button a href="2011lc.html">2023</button>
+
+
+</div>
+<h1> Junior cert listenings</h1>
+<div id="choose_listenings">
+   
+    
+    <!-- Year Buttons -->
+    <button><a href="../juniorcert/2023jc.html">2023</a></button>
+    <button><a href="../juniorcert/2022jc.html">2022</a></button>
+    <button><a href="2019jc.html">2019</a></button>
+    <button a href="2018jc.html">2023</button>
+    <button a href="2017jc.html">2023</button>
+    <button a href="2016jc.html">2023</button>
+
+</div>
+
+<div id="notes_section">
+    <h1 class="page title"> Notes</h1>
+    <!-- here i want a section where the user can scroll through different tabs containing different notes very small boxxes and can click on them to open the full page beneath i want a button saying see all notes-->
+<p>coming soon</p>
+</div>
+<div id="practse section">
+    <h1 class="page title"> Practise</h1>
+
+    <p> coming soon</p>
+
+    <!-- here i want a section where the user can scroll through different tabs containing different activites  very small boxxes and can click on them to open the full page beneath i want a button saying see all notes-->
+</div>
+
+
+
+
+<script>
+function searchYear() {
+    var input = document.getElementById('search_listenings');
+    var year = input.value.trim();
+
+    if (year.match(/^[0-9]{4}$/)) {
+        window.location.href = year + '.html';
+    } else {
+        alert('Please enter a valid year (e.g., 2022)');
+    }
+}
+
+function updateSuggestions(event) {
+    var input = document.getElementById('search_listenings');
+    var filter = input.value.trim();
+    var suggestions = document.getElementById('suggestions');
+
+    if (filter.length >= 3) {
+        var years = ['2019', '2018', '2017', '2016', '2015', '2014']; // Update as needed
+        var matches = years.filter(year => year.startsWith(filter));
+
+        if (matches.length > 0) {
+            suggestions.innerHTML = matches.map(year => `<div onclick="selectYear('${year}')">${year}</div>`).join('');
+            suggestions.style.display = 'block';
+        } else {
+            suggestions.style.display = 'none';
+        }
+    } else {
+        suggestions.style.display = 'none';
+    }
+
+    if (event.key === 'Enter') {
+        searchYear();
+    }
+}
+
+function selectYear(year) {
+    document.getElementById('search_listenings').value = year;
+    searchYear();
+}
+
+
+</script>
+</body>
+</html>
